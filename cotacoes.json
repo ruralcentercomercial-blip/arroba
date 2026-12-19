@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T16:14:07.134138+00:00",
+  "atualizado_em": "2026-12-19T15:28:06.249716+00:00",
   "fonte": "AgroDoc AI",
   "cotacoes": [
     {
@@ -54,8 +54,8 @@
     {
       "uf": "GO",
       "estado": "Goiás",
-      "valor": 390.0,
-      "data_cotacao": "2026-12-18T12:14:01-04:00",
+      "valor": 388.0,
+      "data_cotacao": "2026-12-19T11:28:02-04:00",
       "fonte": "AgroDoc AI"
     },
     {
@@ -69,28 +69,28 @@
       "uf": "MT",
       "estado": "Mato Grosso",
       "valor": 383.0,
-      "data_cotacao": "2026-12-18T12:14:01-04:00",
+      "data_cotacao": "2026-12-19T11:28:02-04:00",
       "fonte": "AgroDoc AI"
     },
     {
       "uf": "MS",
       "estado": "Mato Grosso do Sul",
       "valor": 390.0,
-      "data_cotacao": "2026-12-18T12:14:01-04:00",
+      "data_cotacao": "2026-12-19T11:28:02-04:00",
       "fonte": "AgroDoc AI"
     },
     {
       "uf": "MG",
       "estado": "Minas Gerais",
       "valor": 395.0,
-      "data_cotacao": "2026-12-18T12:14:02-04:00",
+      "data_cotacao": "2026-12-19T11:28:03-04:00",
       "fonte": "AgroDoc AI"
     },
     {
       "uf": "PA",
       "estado": "Pará",
       "valor": 398.0,
-      "data_cotacao": "2026-12-18T12:14:02-04:00",
+      "data_cotacao": "2026-12-19T11:28:03-04:00",
       "fonte": "AgroDoc AI"
     },
     {
@@ -103,7 +103,7 @@
       "uf": "PR",
       "estado": "Paraná",
       "valor": 403.0,
-      "data_cotacao": "2026-12-18T12:14:04-04:00",
+      "data_cotacao": "2026-12-19T11:28:04-04:00",
       "fonte": "AgroDoc AI"
     },
     {
@@ -141,7 +141,7 @@
       "uf": "RO",
       "estado": "Rondônia",
       "valor": 382.0,
-      "data_cotacao": "2026-12-18T12:14:06-04:00",
+      "data_cotacao": "2026-12-19T11:28:05-04:00",
       "fonte": "AgroDoc AI"
     },
     {
@@ -160,7 +160,7 @@
       "uf": "SP",
       "estado": "São Paulo",
       "valor": 397.0,
-      "data_cotacao": "2026-12-18T12:14:06-04:00",
+      "data_cotacao": "2026-12-19T11:28:05-04:00",
       "fonte": "AgroDoc AI"
     },
     {
@@ -173,7 +173,7 @@
       "uf": "TO",
       "estado": "Tocantins",
       "valor": 390.0,
-      "data_cotacao": "2026-12-18T12:14:07-04:00",
+      "data_cotacao": "2026-12-19T11:28:06-04:00",
       "fonte": "AgroDoc AI"
     }
   ]
